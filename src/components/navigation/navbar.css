@@ -1,0 +1,35 @@
+
+.navbar {
+    padding: 1rem;
+    background-color: #071925;
+    color: #fff;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: 1fr;
+    grid-template-columns: repeat(12 1fr);
+    align-items: center;
+}
+
+#logo {
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+#home {
+    grid-column-start: 10;
+    grid-column-end: 11;
+    justify-self: end;
+}
+
+#portfolio {
+    grid-column-start: 11;
+    grid-column-end: 12;
+    justify-self: center;
+}
+
+#blog {
+    grid-column-start: 12;
+    grid-column-end: 13;
+    justify-self: start;
+}
+
