@@ -142,9 +142,9 @@ header.sticky {
     overflow: hidden;
     text-decoration: none;
     margin: 0 2rem 2rem 0;
-    -webkit-box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
-    -moz-box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
-    box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
+    -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
   }
 
   .blog::before {

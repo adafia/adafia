@@ -10,9 +10,9 @@
     display: flex;
     height: 60%;
     width: 60%;
-    -webkit-box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
-    -moz-box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
-    box-shadow: 3px 3px 19px 0px rgba(0, 0, 0, 0.582);
+    -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
 
     .designer {
       display: flex;
@@ -67,11 +67,11 @@
         transform: scaleY(1);
         transition-delay: 0.5s;
       }
-    
+
       a:hover::before {
         transform: scaleY(0);
       }
-    
+
       a::after {
         content: '';
         position: absolute;
@@ -83,7 +83,7 @@
         transition: 0.5s ease-in-out;
         transform: scaleX(1);
       }
-    
+
       a:hover::after {
         transform: scaleX(0);
       }
@@ -141,11 +141,11 @@
         transform: scaleY(1);
         transition-delay: 0.5s;
       }
-    
+
       a:hover::before {
         transform: scaleY(0);
       }
-    
+
       a::after {
         content: '';
         position: absolute;
@@ -157,7 +157,7 @@
         transition: 0.5s ease-in-out;
         transform: scaleX(1);
       }
-    
+
       a:hover::after {
         transform: scaleX(0);
       }
