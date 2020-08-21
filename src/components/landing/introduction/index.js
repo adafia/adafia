@@ -1,10 +1,40 @@
 import React, { Fragment } from 'react';
+import { Link } from 'react-router-dom';
 import './styles/introduction.scss';
 
 export default function Introduction() {
   return (
     <Fragment>
-      <div className='introduction-parent'></div>
+      <div className='introduction-parent'>
+        <div className='wrapper'>
+          <div className='designer'>
+            <h2>designer.</h2>
+            <p>
+              UI/UX designer that takes pride in creating beautiful and
+              functionally intuitive user interfaces that reward users with a
+              satisfying experience.
+            </p>
+            <p>Take a look at some of my designs</p>
+            <Link to='/designer'>
+              <span>See designs</span>
+            </Link>
+          </div>
+          <div className='engineer'>
+            <Link to='/engineer'>
+              <span>See projects</span>
+            </Link>
+            <p>
+              Technology enthusiast with a plethora of skills relevant to the
+              field of full-stack web application engineering and development.
+            </p>
+            <p>
+              Experience in building both RESTFUL and
+              GraphQL APIs with the MERN and PERN JavaScript stack.
+            </p>
+            <h2>engineer.</h2>
+          </div>
+        </div>
+      </div>
     </Fragment>
   );
 }
