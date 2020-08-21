@@ -1,11 +1,13 @@
+@import '../../../../colours';
+
 .home-parent {
   margin: 0;
-  background-color: #071925;
-  color: #fff;
+  background-color: $light;
+  color: $dark;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 87vh;
+  height: 100vh;
 
   .summary {
     display: flex;
@@ -14,8 +16,8 @@
     justify-content: flex-end;
     padding: 10% 5% 0 0;
 
-    .text {
-      align-self: flex-start;
+    .profile-card {
+      align-self: center;
 
       p {
         margin-bottom: 1rem;
@@ -35,6 +37,10 @@
       border-left: 1px solid #fff;
       height: 100px;
       margin-top: 10px;
+    }
+
+    .section-number {
+      margin-top: 6rem;
     }
 
     .section-header {
@@ -59,8 +65,10 @@
       align-self: flex-start;
       padding: 0 0 5% 5%;
 
-      ul li, p {
+      ul li,
+      p {
         margin-bottom: 1rem;
+        list-style-type: none;
       }
     }
 
@@ -70,23 +78,3 @@
     }
   }
 }
-
-/* 
-.section-number {
-  position: absolute;
-}
-
-.section-header {
-  top: 77%;
-  left: 46.5%;
-}
-
-.stack {
-  display: grid;
-  justify-items: end;
-}
-
-.info-text {
-  display: grid;
-  justify-items: start;
-} */

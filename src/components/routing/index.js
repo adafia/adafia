@@ -1,14 +1,14 @@
 import React from 'react';
 import { Route, Switch } from 'react-router-dom';
 import NavBar from '../navigation';
-import Home from '../home';
+import Landing from '../landing';
 
 export default function Routes () {
   return (
     <div>
       <NavBar />
       <Switch>
-          <Route exact path='/' component={Home} />
+          <Route exact path='/' component={Landing} />
       </Switch>
     </div>
   );

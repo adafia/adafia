@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Cobra Inc.",
+    "description": "Simple twitter clone",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/adafia/cobra-inc-client" }
+    ]
+  },
+  {
+    "title": "Authors’ Haven",
+    "description": "Simple blogging application",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/andela/ah-lobos-frontend" }
+    ]
+  },
+  {
+    "title": "Authors’ Haven",
+    "description": "Simple blogging application",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/andela/ah-lobos-frontend" }
+    ]
+  },
+  {
+    "title": "Authors’ Haven",
+    "description": "Simple blogging application",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/andela/ah-lobos-frontend" }
+    ]
+  },
+  {
+    "title": "Authors’ Haven",
+    "description": "Simple blogging application",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/andela/ah-lobos-frontend" }
+    ]
+  },
+  {
+    "title": "Authors’ Haven",
+    "description": "Simple blogging application",
+    "links": [
+      { "live": "https://cobra-inc.web.app/" },
+      { "code": "https://github.com/andela/ah-lobos-frontend" }
+    ]
+  }
+]
