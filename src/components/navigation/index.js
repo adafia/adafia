@@ -1,46 +1,101 @@
-import React, { Fragment } from 'react';
+import React, { Fragment, Component } from 'react';
 import { Link } from 'react-router-dom';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faPalette, faCoffee, faHome, faCode, faCodeBranch } from '@fortawesome/free-solid-svg-icons';
+import $ from 'jquery';
 import './styles/navbar.scss';
 import flame from './assets/flame.svg';
 
-const NavBar = () => {
-  window.addEventListener('scroll', function () {
-    let header = document.querySelector('header');
-    header.classList.toggle('sticky', window.scrollY > 690);
-  });
+class NavBar extends Component {
 
-  const logoName = '{ Samuel Adafia }';
-  return (
-    <Fragment>
-      <header className='navbar'>
-        <Link to='/' className='logo-wrap'>
-          <img className='logo' src={flame} alt='flame-logo' />
-          <p>{logoName}</p>
-        </Link>
-        <nav>
-          <ul className='nav-links'>
+  componentDidMount(){
+    window.addEventListener('scroll', function () {
+      let header = document.querySelector('header');
+      header.classList.toggle('sticky', window.scrollY > 690);
+    });
+
+    $(document).ready(function(){
+      $(".menu li a").click(function(){
+        let position = $(this).position();
+        let margin = 12;
+        $(".slider").css({"left":+position.left+margin, "transform": "translateX(0)"});
+
+        $(".menu li a").removeClass("active-icon");
+        $(this).addClass("active-icon");
+      })
+    })
+  }
+  
+  render () {
+    const logoName = '{ Samuel Adafia }';
+    return (
+      <Fragment>
+        <header className='navbar'>
+          <Link to='/' className='logo-wrap'>
+            <img className='logo' src={flame} alt='flame-logo' />
+            <p>{logoName}</p>
+          </Link>
+          <nav>
+            <ul className='nav-links'>
+              <li className='nav-item'>
+                <Link to='/'>home</Link>
+              </li>
+              <li className='nav-item'>
+                <Link to='/designer'>designer</Link>
+              </li>
+              <li className='nav-item'>
+                <Link to='/engineer'>engineer</Link>
+              </li>
+            </ul>
+          </nav>
+          <Link className='hire-me' to='/hire-me'>
+            <span>Hire me</span>
+          </Link>
+        </header>
+        <footer className='footer'>
+          <Link to='/blog' className='blog'>
+            BLOG
+          </Link>
+        </footer>
+        <div className='mobile-menu'>
+          <ul className='menu'>
+            <div className='slider'></div>
             <li>
-              <Link to='/'>home</Link>
+              <Link to='/'>
+                <FontAwesomeIcon className='icon' icon={faCoffee} />
+                <span>Meet up</span>
+              </Link>
             </li>
             <li>
-              <Link to='/designer'>designer</Link>
+              <Link to='/'>
+                <FontAwesomeIcon className='icon' icon={faPalette} />
+                <span>Designer</span>
+              </Link>
             </li>
             <li>
-              <Link to='/engineer'>engineer</Link>
+              <Link to='/' className='active-icon'>
+                <FontAwesomeIcon className='icon' icon={faHome} />
+                <span>Home</span>
+              </Link>
+            </li>
+            <li>
+              <Link to='/'>
+                <FontAwesomeIcon className='icon' icon={faCode} />
+                <span>Engineer</span>
+              </Link>
+            </li>
+            <li>
+              <Link to='/'>
+                <FontAwesomeIcon className='icon' icon={faCodeBranch} />
+                <span>Hire me</span>
+              </Link>
             </li>
           </ul>
-        </nav>
-        <Link className='hire-me' to='/hire-me'>
-          <span>Hire me</span>
-        </Link>
-      </header>
-      <footer className='footer'>
-        <Link to='/blog' className='blog'>
-          BLOG
-        </Link>
-      </footer>
-    </Fragment>
-  );
+        </div>
+      </Fragment>
+    );
+  }
+  
 };
 
 export default NavBar;

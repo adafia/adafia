@@ -44,14 +44,15 @@
         padding: 10px 15px;
         text-align: center;
         display: block;
-        border: 1px solid $light;
-        width: 8rem;
+        border: 0.1rem solid $light;
+        width: 8.5rem;
         align-self: flex-end;
 
         span {
           position: relative;
           z-index: 1;
           color: $light;
+          font-weight: 400;
         }
       }
 
@@ -118,14 +119,15 @@
         padding: 10px 15px;
         text-align: center;
         display: block;
-        border: 1px solid $dark;
-        width: 9rem;
+        border: 0.1rem solid $dark;
+        width: 8.5rem;
         align-self: flex-end;
 
         span {
           position: relative;
           z-index: 1;
           color: $dark;
+          font-weight: 400;
         }
       }
 
