@@ -3,6 +3,7 @@
 .introduction-parent {
   height: 100vh;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
 
@@ -162,6 +163,44 @@
 
       a:hover::after {
         transform: scaleX(0);
+      }
+    }
+  }
+
+  .scroll-icon {
+    bottom: -11%;
+    position: relative;
+    width: 2em;
+    height: 4em;
+    border: 0.1rem solid $dark;
+    border-radius: 2em;
+
+    .wheel {
+      position: absolute;
+      left: 50%;
+      top: 15%;
+      width: 0.6em;
+      height: 0.6em;
+      background-color: $dark;
+      transform: translate(-50%, 0);
+      border-radius: 0.6em;
+      animation: wheel 1s ease-in-out infinite;
+    }
+
+    @keyframes wheel {
+      0% {
+        transform: translate(-50%, 0);
+        opacity: 0;
+      }
+      20%,
+      70% {
+        opacity: 1;
+      }
+
+      90%,
+      100% {
+        transform: translate(-50%, 150%);
+        opacity: 0;
       }
     }
   }

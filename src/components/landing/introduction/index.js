@@ -34,6 +34,9 @@ export default function Introduction() {
             <h2>engineer.</h2>
           </div>
         </div>
+        <div className="scroll-icon">
+          <span className="wheel"></span>
+        </div>
       </div>
     </Fragment>
   );
