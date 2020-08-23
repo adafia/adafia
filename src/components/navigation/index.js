@@ -1,32 +1,40 @@
 import React, { Fragment, Component } from 'react';
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faPalette, faCoffee, faHome, faCode, faCodeBranch } from '@fortawesome/free-solid-svg-icons';
+import {
+  faCode,
+  faCodeBranch,
+  faFileAlt,
+  faPencilRuler,
+  faFireAlt,
+} from '@fortawesome/free-solid-svg-icons';
 import $ from 'jquery';
 import './styles/navbar.scss';
 import flame from './assets/flame.svg';
 
 class NavBar extends Component {
-
-  componentDidMount(){
+  componentDidMount() {
     window.addEventListener('scroll', function () {
       let header = document.querySelector('header');
       header.classList.toggle('sticky', window.scrollY > 690);
     });
 
-    $(document).ready(function(){
-      $(".menu li a").click(function(){
+    $(document).ready(function () {
+      $('.menu li a').click(function () {
         let position = $(this).position();
         let margin = 12;
-        $(".slider").css({"left":+position.left+margin, "transform": "translateX(0)"});
+        $('.slider').css({
+          left: +position.left + margin,
+          transform: 'translateX(0)',
+        });
 
-        $(".menu li a").removeClass("active-icon");
-        $(this).addClass("active-icon");
-      })
-    })
+        $('.menu li a').removeClass('active-icon');
+        $(this).addClass('active-icon');
+      });
+    });
   }
-  
-  render () {
+
+  render() {
     const logoName = '{ Samuel Adafia }';
     return (
       <Fragment>
@@ -62,19 +70,19 @@ class NavBar extends Component {
             <div className='slider'></div>
             <li>
               <Link to='/'>
-                <FontAwesomeIcon className='icon' icon={faCoffee} />
-                <span>Meet up</span>
+                <FontAwesomeIcon className='icon' icon={faFileAlt} />
+                <span>Blog</span>
               </Link>
             </li>
             <li>
               <Link to='/'>
-                <FontAwesomeIcon className='icon' icon={faPalette} />
+                <FontAwesomeIcon className='icon' icon={faPencilRuler} />
                 <span>Designer</span>
               </Link>
             </li>
             <li>
               <Link to='/' className='active-icon'>
-                <FontAwesomeIcon className='icon' icon={faHome} />
+                <FontAwesomeIcon className='icon' icon={faFireAlt} />
                 <span>Home</span>
               </Link>
             </li>
@@ -95,7 +103,6 @@ class NavBar extends Component {
       </Fragment>
     );
   }
-  
-};
+}
 
 export default NavBar;
