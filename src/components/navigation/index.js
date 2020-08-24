@@ -65,6 +65,12 @@ class NavBar extends Component {
             BLOG
           </Link>
         </footer>
+        <div className='mobile-logo'>
+          <Link to='/' className='logo-wrap'>
+            <img className='logo' src={flame} alt='flame-logo' />
+            <p>{logoName}</p>
+          </Link>
+        </div>
         <div className='mobile-menu'>
           <ul className='menu'>
             <div className='slider'></div>

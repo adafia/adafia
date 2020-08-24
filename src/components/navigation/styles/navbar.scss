@@ -1,6 +1,7 @@
 @import '../../../_colours.scss';
 
-.mobile-menu {
+.mobile-menu,
+.mobile-logo {
   display: none;
 }
 
@@ -198,6 +199,37 @@ header.sticky {
   * {
     margin: 0;
     padding: 0;
+  }
+
+  .mobile-logo {
+    display: flex;
+    position: fixed;
+    top: 0;
+    background-color: $light;
+    width: 100%;
+    justify-content: center;
+    z-index: 9;
+    height: 6vh;
+    padding: 0.1rem;
+
+    a.logo-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: $dark;
+
+      .logo {
+        cursor: pointer;
+        height: 30px;
+      }
+
+      p {
+        margin-left: 0.8rem;
+        font-size: 16px;
+        font-weight: 400;
+      }
+    }
   }
 
   header.navbar,
