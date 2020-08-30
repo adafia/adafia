@@ -216,6 +216,23 @@
 }
 
 
+@media screen and (max-width: 1068px) {
+  .introduction-parent {
+    .wrapper {
+      width: 85%;
+    }
+  }
+}
+
+@media screen and (max-width: 868px) {
+  .introduction-parentt {
+    .wrapper {
+      width: 85%;
+    }
+    
+  }
+}
+
 // mobile view
 @media screen and (max-width: 450px) and (min-width: 200px){
   .introduction-parent {

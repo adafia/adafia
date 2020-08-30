@@ -35,7 +35,7 @@ class NavBar extends Component {
   }
 
   render() {
-    const logoName = '{ Samuel Adafia }';
+    const logoName = 'adafia';
     return (
       <Fragment>
         <header className='navbar'>

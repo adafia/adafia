@@ -1,18 +1,26 @@
 @import '../../../_colours.scss';
 
 .blog-parent {
-  margin-top: 5rem;
+  width: 60%;
+  margin: 0 auto;
+
+  h2 {
+    margin: 6rem 0 2rem 0;
+    font-weight: 300;
+  }
 
   .blogs {
     display: flex;
-    width: 80%;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    justify-content: center;
+    width: 100%;
     margin: 0 auto;
 
     .blog-card {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 0 0 2rem 0;
       margin: 1rem;
       width: 20rem;
       -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
@@ -56,19 +64,116 @@
       a.read-blog {
         text-decoration: none;
         color: $light;
-        background: $dark;
+        background: $light-grey;
         align-self: flex-end;
-        margin-right: 1.5rem;
-        font-weight: 300;
+        width: 8rem;
+        font-weight: 100;
         padding: 0.5rem;
         transition: 0.5s ease-in-out;
+        text-align: center;
       }
 
       a.read-blog:hover {
-        border: 1px solid $dark;
-        color: $dark;
-        background: $light;
-        font-weight: 500;
+        background: $dark;
+      }
+    }
+  }
+}
+
+
+
+@media screen and (max-width: 1068px) {
+  .blog-parent {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 868px) {
+  .blog-parent {
+    width: 90%;
+    height: 100vh;
+
+    h2 {
+      margin: 3rem 0 1rem 0;
+      font-size: 15px;
+    }
+  
+    .blogs {
+      padding-bottom: 8rem;
+      width: 100%;
+  
+      .blog-card {
+        img {
+          margin-bottom: 0.1rem;
+        }
+  
+        .blog-details {
+          .blog-title {
+            a {
+              font-size: 14px;
+            }
+          }
+  
+          .tags {
+            span {
+              font-size: 10px;
+            }
+          }
+  
+          .blog-description {
+            font-size: 12px;
+          }
+        }
+  
+        a.read-blog {
+          background: $dark;
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .blog-parent {
+    width: 90%;
+    height: 100vh;
+
+    h2 {
+      margin: 3rem 0 1rem 0;
+      font-size: 15px;
+    }
+  
+    .blogs {
+      padding-bottom: 8rem;
+  
+      .blog-card {
+        img {
+          margin-bottom: 0.1rem;
+        }
+  
+        .blog-details {
+          .blog-title {
+            a {
+              font-size: 14px;
+            }
+          }
+  
+          .tags {
+            span {
+              font-size: 10px;
+            }
+          }
+  
+          .blog-description {
+            font-size: 12px;
+          }
+        }
+  
+        a.read-blog {
+          background: $dark;
+          font-size: 12px;
+        }
       }
     }
   }

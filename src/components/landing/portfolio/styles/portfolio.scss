@@ -1,121 +1,88 @@
 @import '../../../../colours';
 
 .portfolio-parent {
-  margin: 0;
-  background-color: $light;
-  color: $dark;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  width: 60%;
   height: 100vh;
-  width: 100%;
-  padding-top: 5rem;
+  margin: 0 auto;
 
   .heading {
-    margin: 2rem 0 2rem 3rem;
-    font-size: 22px;
+    margin: 6rem 0 2rem 0;
+    font-weight: 300;
   }
 
   .projects {
     display: flex;
-    align-self: center;
     flex-wrap: wrap;
-    width: 80%;
-    height: 100%;
-    padding: 1rem;
+    align-content: flex-start;
+    width: 100%;
+    height: 80%;
+    margin: 0 auto;
+    justify-content: center;
 
     .project-card {
-      background-color: $light;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: $dark;
+      color: $light;
+      width: 15rem;
+      height: 12rem;
+      margin: 1rem;
       -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
       -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
       box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
-      color: $dark;
-      width: 100%;
-      max-width: 32rem;
-      max-height: 15rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 0.1rem;
-      margin: 1rem 3rem 1rem 0;
-
-      .project-img {
-        min-width: 15rem;
-        max-width: 15rem;
-        height: 10rem;
-        transform: translateX(-1rem);
-        position: relative;
-
-        img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-          display: block;
-          border-radius: 0.1rem;
-        }
-      }
-
 
       .project-info {
         display: flex;
         flex-direction: column;
-        width: 60%;
-        height: 100%;
-        margin: 4.5rem .5rem 0 0;
-
-        .project-date span {
-          display: block;
-          color: rgba(0, 0, 0, 0.5);
-          font-size: 12px;
-          font-weight: 300;
-          margin: 0.4rem;
-        }
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 75%;
 
         .project-title {
           font-size: 16px;
-          margin: 0.5rem 0 1rem;
+          margin: 0.5rem;
           text-transform: uppercase;
-          color: $dark;
         }
 
         .project-description {
-          margin-bottom: 1rem;
+          margin: 0.5rem;
           font-size: 14px;
-          color: $dark;
+        }
+      }
+      .card-buttons {
+        display: flex;
+        height: 25%;
+        width: 100%;
+        
+        .live,
+        .code {
+          width: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 100%;
+          transition: all 0.3s ease 0s;
+          text-decoration: none;
+          color: $light;
+          font-weight: 300;
+          font-size: 14px;
         }
 
-        .card-buttons {
-          display: flex;
-          height: 2.5rem;
-          width: 100%;
-          
+        .live {
+          background-color: $dark-grey;
+        }
+        .code {
+          background-color: $light-grey;
+        }
 
-          .live,
-          .code {
-            width: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            height: 100%;
-            transition: all 0.3s ease 0s;
-            text-decoration: none;
-            color: $light;
-            font-weight: 300;
-            font-size: 14px;
-          }
-
-          .live {
-            background-color: rgb(39, 39, 39);
-          }
-          .code {
-            background-color: rgb(56, 56, 56);
-          }
-
-          .code:hover,
-          .live:hover {
-            background-color: $dark;
-            color: $light;
-          }
+        .code:hover,
+        .live:hover {
+          background-color: $dark;
+          color: $light;
         }
       }
     }
@@ -124,47 +91,23 @@
 
 @media screen and (max-width: 1068px) {
   .portfolio-parent {
-    .projects {
-      .project-card {
-        max-width: 40rem;
-
-        .project-img {
-          min-width: 10rem;
-          max-width: 10rem;
-        }
-      }
-    }
+    width: 85%;
   }
 }
 
 @media screen and (max-width: 868px) {
   .portfolio-parent {
-    .projects {
-      flex-wrap: wrap;
-
-      .project-card {
-        max-width: 30rem;
-        margin-bottom: 0;
-      }
-    }
+    width: 85%;
   }
 }
 
 @media screen and (max-width: 768px) {
   .portfolio-parent {
-    .projects {
-      .project-card {
-        padding: 0.1rem;
-        flex-direction: column;
-        max-height: 55rem;
-        background-color: red;
+    width: 85%;
 
-        .project-img {
-          min-width: 100%;
-          max-width: 100%;
-          transform: translate(0, 0.8rem);
-        }
-      }
+    .heading {
+      margin: 0 0 1rem 0;
+      font-size: 14px;
     }
   }
 }

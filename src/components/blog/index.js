@@ -1,4 +1,4 @@
-import React, { Fragment, useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import './styles/blog.scss';
 
 export default function Blog() {
@@ -41,8 +41,8 @@ export default function Blog() {
               <p className='blog-description'>{blog.description}</p>
             </div>
             <a
-            className="read-blog"  
-            href={blog.canonical_url}
+              className='read-blog'
+              href={blog.canonical_url}
               target='_blank'
               rel='noopener noreferrer'
             >
@@ -55,11 +55,9 @@ export default function Blog() {
   };
 
   return (
-    <Fragment>
-      <div className='blog-parent'>
-        <h1 className='heading'>Blogs</h1>
-        <div className='blogs'>{renderBlogs()}</div>
-      </div>
-    </Fragment>
+    <div className='blog-parent'>
+      <h2 className='heading'>Blogs</h2>
+      <div className='blogs'>{renderBlogs()}</div>
+    </div>
   );
 }
