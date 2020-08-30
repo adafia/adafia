@@ -4,7 +4,7 @@ export default function CardLink({ link, className, text }) {
   // console.log(link)
   return (
     <a
-      className={className}
+      className={`project-cta ${className}`}
       href={link}
       target='_blank'
       rel='noopener noreferrer'

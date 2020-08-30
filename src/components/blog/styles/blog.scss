@@ -1,0 +1,75 @@
+@import '../../../_colours.scss';
+
+.blog-parent {
+  margin-top: 5rem;
+
+  .blogs {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0 0 2rem 0;
+      margin: 1rem;
+      width: 20rem;
+      -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+
+      img {
+        width: 100%;
+        max-height: 60%;
+        object-fit: cover;
+        margin-bottom: 0.2rem;
+      }
+
+      .blog-details {
+        padding: 0.5rem;
+        .blog-title {
+          margin: 0.5rem;
+          a {
+            text-decoration: none;
+            font-weight: 500;
+            color: $dark;
+          }
+        }
+
+        .tags {
+          display: flex;
+          width: 95%;
+
+          span {
+            margin: 0.5rem;
+            font-size: 12px;
+          }
+        }
+
+        .blog-description {
+          margin: 0.5rem;
+          font-size: 14px;
+        }
+      }
+
+      a.read-blog {
+        text-decoration: none;
+        color: $light;
+        background: $dark;
+        align-self: flex-end;
+        margin-right: 1.5rem;
+        font-weight: 300;
+        padding: 0.5rem;
+        transition: 0.5s ease-in-out;
+      }
+
+      a.read-blog:hover {
+        border: 1px solid $dark;
+        color: $dark;
+        background: $light;
+        font-weight: 500;
+      }
+    }
+  }
+}

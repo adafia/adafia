@@ -167,6 +167,14 @@
     }
   }
 
+  div.hide {
+    border: 0.1rem solid $light;
+
+    span.hide {
+      background-color: $light;
+    }
+  }
+
   .scroll-icon {
     bottom: -11%;
     position: relative;
@@ -174,6 +182,7 @@
     height: 4em;
     border: 0.1rem solid $dark;
     border-radius: 2em;
+    transition: 0.5s ease-in-out;
 
     .wheel {
       position: absolute;

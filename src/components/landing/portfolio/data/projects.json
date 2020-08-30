@@ -2,6 +2,7 @@
   {
     "title": "Cobra Inc.",
     "description": "Simple twitter clone",
+    "image": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60",
     "links": [
       { "live": "https://cobra-inc.web.app/" },
       { "code": "https://github.com/adafia/cobra-inc-client" }
@@ -10,38 +11,7 @@
   {
     "title": "Authors’ Haven",
     "description": "Simple blogging application",
-    "links": [
-      { "live": "https://cobra-inc.web.app/" },
-      { "code": "https://github.com/andela/ah-lobos-frontend" }
-    ]
-  },
-  {
-    "title": "Authors’ Haven",
-    "description": "Simple blogging application",
-    "links": [
-      { "live": "https://cobra-inc.web.app/" },
-      { "code": "https://github.com/andela/ah-lobos-frontend" }
-    ]
-  },
-  {
-    "title": "Authors’ Haven",
-    "description": "Simple blogging application",
-    "links": [
-      { "live": "https://cobra-inc.web.app/" },
-      { "code": "https://github.com/andela/ah-lobos-frontend" }
-    ]
-  },
-  {
-    "title": "Authors’ Haven",
-    "description": "Simple blogging application",
-    "links": [
-      { "live": "https://cobra-inc.web.app/" },
-      { "code": "https://github.com/andela/ah-lobos-frontend" }
-    ]
-  },
-  {
-    "title": "Authors’ Haven",
-    "description": "Simple blogging application",
+    "image": "https://images.unsplash.com/photo-1530787167509-8eca32f47c60?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60",
     "links": [
       { "live": "https://cobra-inc.web.app/" },
       { "code": "https://github.com/andela/ah-lobos-frontend" }

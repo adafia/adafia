@@ -176,7 +176,7 @@ header.sticky {
     width: 200%;
     background: $light;
     border-radius: 30%;
-    animation: spin 6s ease-in-out infinite;
+    animation: spin 6s ease-in-out forwards;
   }
 
   .blog:hover::before {
