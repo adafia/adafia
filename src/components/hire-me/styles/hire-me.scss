@@ -1,0 +1,162 @@
+@import '../../../_colours.scss';
+
+.hire-me-parent {
+  width: 60%;
+  height: 75vh;
+  margin: 7rem auto 0 auto;
+  display: flex;
+  align-items: center;
+  padding-top: 1.5rem;
+  -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+  -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+  box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+
+  .about-me {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .profile-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      width: 100%;
+      margin: 0 2rem;
+      
+
+      .avi {
+        height: 60%;
+        img {
+          height: 100%;
+          width: 100%;
+          object-fit: cover;
+        }
+      }
+
+      .top-text {
+        text-align: center;
+        padding: 0.5rem;
+
+        .name {
+          font-size: 25px;
+        }
+
+        p {
+          font-weight: 500;
+        }
+      }
+
+      .career-profile {
+        padding: 0 1rem 0.8rem 1rem;
+        margin-top: 0.1rem;
+
+        p {
+          margin-bottom: 0.5rem;
+          text-align: center;
+          font-size: 14px;
+        }
+      }
+
+      a {
+        text-decoration: none;
+        align-self: center;
+        background-color: $dark;
+        color: $light;
+        width: 8rem;
+        padding: 0.5rem;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      a:hover {
+        background-color: $light-grey;
+      }
+    }
+  }
+
+  .contact-form {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    form {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      width: 100%;
+      background: $light;
+      
+
+      h2 {
+        font-weight: 300;
+        margin-bottom: 1rem;
+        background: $dark;
+        color: $light;
+        font-size: 18px;
+        padding: 1rem;
+        text-transform: uppercase;
+      }
+
+      label {
+        display: block;
+        margin: 1rem;
+
+        input {
+          width: 25rem;
+          height: 3rem;
+          padding: 1rem;
+          border: none;
+          background-color: $semi-light;
+          // border: 1px solid $dark;
+          border-radius: 2px;
+          transition: 0.5s ease-in-out;
+          // background-color: transparent;
+        }
+
+        input::placeholder, textarea::placeholder {
+          font-family: 'Montserrat', sans-serif, monospace;
+          font-weight: 300;
+          opacity: 0.5;
+          color: $dark-grey;
+        }
+
+        input:focus, textarea:focus {
+          background-color: $light;
+          outline: 1px solid $dark;
+        }
+
+        textarea {
+          max-width: 25rem;
+          min-width: 25rem;
+          max-height: 10rem;
+          min-height: 10rem;
+          padding: 0.5rem;
+          border: none;
+          border-radius: 2px;
+          background-color: $semi-light;
+        }
+      }
+
+      button {
+        align-self: flex-end;
+        background-color: $dark;
+        color: $light;
+        width: 6rem;
+        padding: 0.5rem;
+        text-align: center;
+        margin-right: 3rem;
+        font-size: 16px;
+        border: none;
+      }
+
+      button:hover {
+        background-color: $light-grey;
+      }
+    }
+  }
+}

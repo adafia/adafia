@@ -99,7 +99,7 @@ class NavBar extends Component {
               </Link>
             </li>
             <li>
-              <Link to='/'>
+              <Link to='/hire-me'>
                 <FontAwesomeIcon className='icon' icon={faCodeBranch} />
                 <span>Hire me</span>
               </Link>

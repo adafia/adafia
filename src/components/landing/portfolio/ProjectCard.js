@@ -1,7 +1,7 @@
 import React from 'react';
 import CardLink from './CardLink';
 
-export default function ProjectCard({ title, description, image, links }) {
+export default function ProjectCard({ title, description, links }) {
   const renderCardLink = () => {
     return links.map((link, idx) => {
       const { live, code } = link;

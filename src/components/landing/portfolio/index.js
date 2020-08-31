@@ -6,12 +6,11 @@ import projectData from './data/projects.json';
 export default function Portfolio() {
   const renderProjects = () => {
     return projectData.map((project, idx) => {
-      const { title, description, image, links } = project;
+      const { title, description, links } = project;
       return (
         <ProjectCard
           key={idx}
           title={title}
-          image={image}
           description={description}
           links={links}
         />

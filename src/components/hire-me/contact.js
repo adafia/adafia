@@ -1,0 +1,76 @@
+import React, { Component } from 'react';
+
+export default class Contact extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      name: '',
+      email: '',
+      message: '',
+      disabled: false,
+      sent: null,
+    };
+  }
+
+  handleChange = event => {
+    const target = event.target;
+    const name = target.name;
+    const value = target.type === 'checkbox' ? target.checked : target.value;
+    this.setState({
+      [name]: value,
+    });
+  };
+
+  handleSubmit = event => {
+    event.preventDefault();
+
+    this.setState({
+      disabled: true,
+      sent: true,
+    })
+  }
+
+  render() {
+    return (
+      <form onSubmit={this.handleSubmit}>
+        <h2>Send me a message</h2>
+        <label htmlFor='full-name'>
+          <input
+            id='full-name'
+            name='name'
+            placeholder='Fullname'
+            type='text'
+            value={this.state.name}
+            onChange={this.handleChange}
+          />
+        </label>
+        <label htmlFor='email'>
+          <input
+            id='email'
+            name='email'
+            placeholder='Email'
+            type='email'
+            value={this.state.email}
+            onChange={this.handleChange}
+          />
+        </label>
+        <label htmlFor='message'>
+          <textarea
+            id='message'
+            name='message'
+            placeholder='Type your message here...'
+            as='textarea'
+            rows='3'
+            value={this.state.message}
+            onChange={this.handleChange}
+          />
+        </label>
+        <button type='submit' disabled={this.state.disabled}>
+          Send
+        </button>
+        {this.state.sent === true && <p>Email sent</p>}
+        {this.state.sent === false && <p>Email not sent</p>}
+      </form>
+    );
+  }
+}
