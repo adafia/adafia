@@ -157,6 +157,11 @@
       button:hover {
         background-color: $light-grey;
       }
+
+      button:disabled {
+        background-color: $light-grey;
+        color: grey;
+      }
     }
   }
 }

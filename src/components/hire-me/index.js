@@ -1,8 +1,10 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import Contact from './contact';
 import './styles/hire-me.scss';
 import edem from './assets/edem.png';
+
+const cv =
+  'https://drive.google.com/file/d/1Ic1pVd2tUhzSfdDS5_bLw_NRKj9_S1AT/view?usp=sharing';
 
 export default function HireMe() {
   return (
@@ -24,7 +26,9 @@ export default function HireMe() {
               responsible.
             </p>
           </div>
-          <Link to='/resume'>Read resume</Link>
+          <a href={cv} target='_blank' rel='noopener noreferrer'>
+            Read resume
+          </a>
         </div>
       </div>
       <div className='contact-form'>

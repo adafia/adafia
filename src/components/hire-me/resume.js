@@ -1,8 +1,8 @@
-import React, { Fragment, useState } from 'react';
+import React, { useState } from 'react';
 import { Document, Page } from 'react-pdf';
 import resume from './data/resume.pdf';
+import './styles/resume.scss'
 
-// const res = 'https://drive.google.com/file/d/1Utucavc1urbVwf0Vu4k7pVdi7NoI22qh/view?usp=sharing';
 
 export default function Resume() {
   const [numPages, setNumPages] = useState(null);
@@ -26,8 +26,9 @@ export default function Resume() {
   }
 
   return (
-    <Fragment>
+    <div className='pdf-parent'>
       <Document
+        className='pdf'
         file={resume}
         options={{ workerSrc: '/pdf.worker.js' }}
         onLoadSuccess={onDocumentLoadSuccess}
@@ -49,6 +50,6 @@ export default function Resume() {
           Next
         </button>
       </div>
-    </Fragment>
+    </div>
   );
 }
