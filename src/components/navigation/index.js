@@ -49,10 +49,22 @@ class NavBar extends Component {
                 <Link to='/'>home</Link>
               </li>
               <li className='nav-item'>
-                <Link to='/designer'>designer</Link>
+                <a
+                  href='https://dribbble.com/_adafia_'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                >
+                  designer
+                </a>
               </li>
               <li className='nav-item'>
-                <Link to='/engineer'>engineer</Link>
+                <a
+                  href='https://github.com/adafia'
+                  target='_blank'
+                  rel='noopener noreferrer'
+                >
+                  engineer
+                </a>
               </li>
             </ul>
           </nav>
@@ -81,10 +93,14 @@ class NavBar extends Component {
               </Link>
             </li>
             <li>
-              <Link to='/'>
+              <a
+                href='https://dribbble.com/_adafia_'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
                 <FontAwesomeIcon className='icon' icon={faPencilRuler} />
                 <span>Designer</span>
-              </Link>
+              </a>
             </li>
             <li>
               <Link to='/' className='active-icon'>
@@ -93,10 +109,14 @@ class NavBar extends Component {
               </Link>
             </li>
             <li>
-              <Link to='/'>
+              <a
+                href='https://github.com/adafia'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
                 <FontAwesomeIcon className='icon' icon={faCode} />
                 <span>Engineer</span>
-              </Link>
+              </a>
             </li>
             <li>
               <Link to='/hire-me'>
