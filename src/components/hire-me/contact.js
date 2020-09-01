@@ -1,4 +1,8 @@
 import React, { Component } from 'react';
+import Axios from 'axios';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+const baseUrl = 'https://us-central1-adafia-e9d63.cloudfunctions.net/api/email';
 
 export default class Contact extends Component {
   constructor(props) {
@@ -23,16 +27,45 @@ export default class Contact extends Component {
 
   handleSubmit = event => {
     event.preventDefault();
-
     this.setState({
       disabled: true,
-      sent: true,
-    })
-  }
+    });
+
+    Axios.post(baseUrl, this.state)
+      .then(res => {
+        if (res.data.message === 'Email sent!') {
+          this.setState({
+            disabled: false,
+            sent: true,
+          });
+        } else {
+          this.setState({
+            disabled: false,
+            sent: false,
+          });
+        }
+      })
+      .catch(err => {
+        const errors = err.response.data.errors;
+        if (errors.length) {
+          errors.forEach(error =>
+            toast.dark(error, {
+              autoClose: false,
+              hideProgressBar: true,
+            })
+          );
+        }
+        this.setState({
+          disabled: false,
+          sent: false,
+        });
+      });
+  };
 
   render() {
     return (
       <form onSubmit={this.handleSubmit}>
+        <ToastContainer />
         <h2>Send me a message</h2>
         <label htmlFor='full-name'>
           <input

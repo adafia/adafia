@@ -16,8 +16,6 @@ export default function Blog() {
 
   const renderBlogs = () => {
     if (blogs !== null) {
-      console.log(blogs);
-
       return blogs.map((blog, idx) => {
         const renderTags = () => {
           return blog.tag_list.map((tag, tagIdx) => (
