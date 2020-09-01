@@ -34,6 +34,10 @@ export default class Contact extends Component {
     Axios.post(baseUrl, this.state)
       .then(res => {
         if (res.data.message === 'Email sent!') {
+          toast.dark('🦄 Email sent!', {
+            autoClose: false,
+            hideProgressBar: true,
+          })
           this.setState({
             disabled: false,
             sent: true,
@@ -101,8 +105,6 @@ export default class Contact extends Component {
         <button type='submit' disabled={this.state.disabled}>
           Send
         </button>
-        {this.state.sent === true && <p>Email sent</p>}
-        {this.state.sent === false && <p>Email not sent</p>}
       </form>
     );
   }
