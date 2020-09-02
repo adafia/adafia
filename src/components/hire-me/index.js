@@ -10,19 +10,22 @@ export default function HireMe() {
   return (
     <div className='hire-me-parent'>
       <div className='about-me'>
-        <img src={edem} alt='edem' />
+        <div className="avi">
+          <img src={edem} alt='edem' />
+        </div>
+        
         <div className='career-profile'>
           <h3 className='name'>Samuel Adafia</h3>
           <h4>Software Engineer & UI/UX Designer</h4>
           <p>
             Technology and design enthusiast with a plethora of skills relevant
-            to the field of software engineering. 
+            to the field of software engineering.
           </p>
-        </div>
-        <div className='read-resume'>
-          <a href={cv} target='_blank' rel='noopener noreferrer'>
-            Resume
-          </a>
+          <div className='read-resume'>
+            <a href={cv} target='_blank' rel='noopener noreferrer'>
+              Resume
+            </a>
+          </div>
         </div>
       </div>
       <div className='contact-form'>

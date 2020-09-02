@@ -72,7 +72,7 @@ export default class Contact extends Component {
     return (
       <form onSubmit={this.handleSubmit}>
         <ToastContainer />
-        <h2>Send me a message</h2>
+        <h2>Send me an email</h2>
         <label htmlFor='full-name'>
           <input
             id='full-name'
