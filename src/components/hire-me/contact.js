@@ -34,9 +34,10 @@ export default class Contact extends Component {
     Axios.post(baseUrl, this.state)
       .then(res => {
         if (res.data.message === 'Email sent!') {
-          toast.dark('🦄 Email sent!', {
+          toast.dark('🚀 Email sent!', {
             autoClose: false,
             hideProgressBar: true,
+            closeButton: false
           })
           this.setState({
             disabled: false,
@@ -56,6 +57,7 @@ export default class Contact extends Component {
             toast.dark(error, {
               autoClose: false,
               hideProgressBar: true,
+              closeButton: false
             })
           );
         }
