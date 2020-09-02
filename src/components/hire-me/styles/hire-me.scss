@@ -2,8 +2,8 @@
 
 .hire-me-parent {
   width: 60%;
-  height: 75vh;
-  margin: 7rem auto 4rem auto;
+  height: 70vh;
+  margin: 6rem auto 5rem auto;
   display: flex;
   align-items: center;
   -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
@@ -13,54 +13,67 @@
   .about-me {
     width: 45%;
     height: 100%;
+    position: relative;
 
-    img {
+    .avi {
+      display: flex;
       height: 100%;
-    }
-    .career-profile {
-      width: 75%;
-      padding: 1rem;
-      position: relative;
-      margin: -32% 0 0 2%;
-      background: $light;
 
-      h3.name {
-        font-size: 16px;
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .career-profile {
+      display: flex;
+      position: absolute;
+      flex-direction: column;
+      padding: 0.8rem;
+      width: 20rem;
+      bottom: 2%;
+      left: 2.5%;
+      background: $light;
+      opacity: 0.9;
+
+      h3 {
         font-weight: 300;
+        font-size: 16px;
         margin-bottom: 0.3rem;
+        opacity: 1;
       }
 
       h4 {
-        font-size: 14px;
         font-weight: 500;
+        font-size: 14px;
         margin-bottom: 0.3rem;
+        opacity: 1;
       }
 
       p {
-        font-size: 12px;
+        font-size: 13px;
+        margin-bottom: 0.4rem;
+        opacity: 1;
       }
-    }
-    .read-resume {
-      position: relative;
-      margin: -6.5% 0 0 77%;
-
-      a {
-        text-decoration: none;
+      .read-resume {
+        align-self: flex-end;
         background-color: $dark;
-        color: $light;
-        width: 8rem;
+        width: 6rem;
         padding: 0.5rem;
         text-align: center;
-      }
+        opacity: 1;
 
-      a:hover {
-        background-color: $light-grey;
+        a {
+          text-decoration: none;
+          color: $light;
+          font-size: 16px;
+        }
       }
     }
   }
 
   .contact-form {
-    width: 50%;
+    width: 55%;
     height: 100%;
     display: flex;
     align-items: center;
@@ -130,7 +143,7 @@
         width: 6rem;
         padding: 0.5rem;
         text-align: center;
-        margin-right: 2rem;
+        margin-right: 3.5rem;
         font-size: 16px;
         border: none;
       }
@@ -150,10 +163,18 @@
 @media screen and (max-width: 1068px) {
   .hire-me-parent {
     width: 90%;
+
+    .contact-form {
+      form {
+        button {
+          margin-right: 4rem;
+        }
+      }
+    }
   }
 }
 
-@media screen and (max-width: 868px) and (min-width: 768px) {
+@media screen and (max-width: 868px) {
   .hire-me-parent {
     width: 85%;
     margin: 6rem auto 4rem auto;
@@ -172,8 +193,61 @@
           font-size: 12px;
         }
       }
-      .read-resume {
-        margin: -4% 0 0 62%;
+    }
+
+    .contact-form {
+      width: 55%;
+
+      form {
+        label {
+          input {
+            width: 18rem;
+          }
+
+          textarea {
+            max-width: 18rem;
+            min-width: 18rem;
+          }
+        }
+
+        button {
+          margin-right: 4rem;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hire-me-parent {
+    width: 85%;
+    margin: 6rem auto 4rem auto;
+
+    .about-me {
+      .career-profile {
+        width: 90%;
+        padding: 0.8rem;
+        margin: -35% 0 0 5%;
+
+        h3.name {
+          font-size: 14px;
+        }
+
+        h4 {
+          font-size: 12px;
+        }
+
+        p {
+          font-size: 12px;
+        }
+
+        .read-resume {
+          width: 5rem;
+
+          a {
+            font-size: 14px;
+          }
+        }
       }
     }
 
@@ -190,6 +264,12 @@
             max-width: 18rem;
             min-width: 18rem;
           }
+        }
+
+        button {
+          margin-right: 2rem;
+          font-size: 14px;
+          width: 5rem;
         }
       }
     }
@@ -225,6 +305,10 @@
             max-height: 8rem;
             min-height: 8rem;
           }
+        }
+
+        button {
+          margin-right: 2rem;
         }
       }
     }
