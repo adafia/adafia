@@ -21,7 +21,7 @@ export default function Portfolio() {
   return (
     <Fragment>
       <div className='portfolio-parent'>
-        <h2 className='heading'>Portfolio preview</h2>
+        <h2 className='heading'>Featured Engineering Projects</h2>
         <div className='projects'>{renderProjects()}</div>
       </div>
     </Fragment>

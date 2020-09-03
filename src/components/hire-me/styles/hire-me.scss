@@ -1,167 +1,178 @@
 @import '../../../_colours.scss';
 
 .hire-me-parent {
-  width: 60%;
-  height: 70vh;
+  width: 70%;
+  height: 100%;
   margin: 6rem auto 5rem auto;
-  display: flex;
-  align-items: center;
-  -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
-  -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
-  box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
 
-  .about-me {
-    width: 45%;
-    height: 100%;
-    position: relative;
-
-    .avi {
-      display: flex;
-      height: 100%;
-
-      img {
-        width: 100%;
-        object-fit: cover;
-      }
-    }
-
-    .career-profile {
-      display: flex;
-      position: absolute;
-      flex-direction: column;
-      padding: 0.8rem;
-      width: 20rem;
-      bottom: 2%;
-      left: 2.5%;
-      background: $light;
-      opacity: 0.9;
-
-      h3 {
-        font-weight: 300;
-        font-size: 16px;
-        margin-bottom: 0.3rem;
-        opacity: 1;
-      }
-
-      h4 {
-        font-weight: 500;
-        font-size: 14px;
-        margin-bottom: 0.3rem;
-        opacity: 1;
-      }
-
-      p {
-        font-size: 13px;
-        margin-bottom: 0.4rem;
-        opacity: 1;
-      }
-      .read-resume {
-        align-self: flex-end;
-        background-color: $dark;
-        width: 6rem;
-        padding: 0.5rem;
-        text-align: center;
-        opacity: 1;
-
-        a {
-          text-decoration: none;
-          color: $light;
-          font-size: 16px;
-        }
-      }
-    }
+  .heading {
+    margin: 6rem 0 2rem 0;
+    font-weight: 300;
   }
 
-  .contact-form {
-    width: 55%;
-    height: 100%;
+  .wrapper {
+    width: 90%;
+    height: 30rem;
+    margin: 0 auto 5rem auto;
     display: flex;
     align-items: center;
-    justify-content: center;
+    -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
 
-    form {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
+    .about-me {
+      width: 45%;
       height: 100%;
-      width: 100%;
-      background: $light;
+      position: relative;
 
-      h2 {
-        font-weight: 300;
-        margin-bottom: 1rem;
-        font-size: 18px;
-        padding: 1rem;
-        text-transform: uppercase;
+      .avi {
+        display: flex;
+        height: 100%;
+
+        img {
+          width: 100%;
+          object-fit: cover;
+        }
       }
 
-      label {
-        margin-bottom: 0.5rem;
+      .career-profile {
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        padding: 0.8rem;
+        width: 20rem;
+        bottom: 2%;
+        left: 2.5%;
+        background: $light;
+        opacity: 0.9;
 
-        input {
-          width: 25rem;
-          height: 3rem;
-          padding: 1rem;
-          border: none;
-          background-color: $semi-light;
-          border-radius: 2px;
-          transition: 0.5s ease-in-out;
-        }
-
-        input::placeholder,
-        textarea::placeholder {
-          font-family: 'Montserrat', sans-serif, monospace;
+        h3 {
           font-weight: 300;
-          opacity: 0.5;
-          color: $dark-grey;
+          font-size: 16px;
+          margin-bottom: 0.3rem;
+          opacity: 1;
         }
 
-        input:focus,
-        textarea:focus {
-          background-color: $light;
-          outline: none;
+        h4 {
+          font-weight: 500;
+          font-size: 14px;
+          margin-bottom: 0.3rem;
+          opacity: 1;
         }
 
-        textarea {
-          max-width: 25rem;
-          min-width: 25rem;
-          max-height: 10rem;
-          min-height: 10rem;
+        p {
+          font-size: 13px;
+          margin-bottom: 0.4rem;
+          opacity: 1;
+        }
+        .read-resume {
+          align-self: flex-end;
+          background-color: $dark;
+          width: 6rem;
           padding: 0.5rem;
-          border: none;
-          border-radius: 2px;
-          background-color: $semi-light;
-          transition: 0.5s ease-in-out;
+          text-align: center;
+          opacity: 1;
+
+          a {
+            text-decoration: none;
+            color: $light;
+            font-size: 16px;
+          }
         }
       }
+    }
 
-      button {
-        align-self: flex-end;
-        background-color: $dark;
-        color: $light;
-        width: 6rem;
-        padding: 0.5rem;
-        text-align: center;
-        margin-right: 3.5rem;
-        font-size: 16px;
-        border: none;
-      }
+    .contact-form {
+      width: 55%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
 
-      button:hover {
-        background-color: $light-grey;
-      }
+      form {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        background: $light;
 
-      button:disabled {
-        background-color: $light-grey;
-        color: grey;
+        h2 {
+          font-weight: 300;
+          margin-bottom: 1rem;
+          font-size: 18px;
+          padding: 1rem;
+        }
+
+        label {
+          margin-bottom: 0.5rem;
+
+          input {
+            width: 25rem;
+            height: 3rem;
+            padding: 1rem;
+            border: none;
+            background-color: $dark-grey;
+            border-radius: 2px;
+            transition: 0.5s ease-in-out;
+          }
+
+          input::placeholder,
+          textarea::placeholder {
+            font-family: 'Montserrat', sans-serif, monospace;
+            font-weight: 300;
+            opacity: 0.5;
+            color: $semi-light;
+          }
+
+          input:focus,
+          textarea:focus {
+            background-color: $light-grey;
+            outline: none;
+          }
+
+          textarea {
+            max-width: 25rem;
+            min-width: 25rem;
+            max-height: 10rem;
+            min-height: 10rem;
+            padding: 0.5rem;
+            border: none;
+            border-radius: 2px;
+            background-color: $dark-grey;
+            color: $semi-light;
+            transition: 0.5s ease-in-out;
+          }
+        }
+
+        button {
+          align-self: flex-end;
+          background-color: $dark;
+          color: $light;
+          width: 6rem;
+          padding: 0.5rem;
+          text-align: center;
+          margin-right: 4rem;
+          font-size: 16px;
+          border: none;
+        }
+
+        button:hover {
+          background-color: $light-grey;
+        }
+
+        button:disabled {
+          background-color: $light-grey;
+          color: grey;
+        }
       }
     }
   }
 }
 
 @media screen and (max-width: 1068px) {
-  .hire-me-parent {
+  .wrapper {
     width: 90%;
 
     .contact-form {
@@ -175,7 +186,7 @@
 }
 
 @media screen and (max-width: 868px) {
-  .hire-me-parent {
+  .wrapper {
     width: 85%;
     margin: 6rem auto 4rem auto;
 
@@ -221,7 +232,7 @@
 @media screen and (max-width: 768px) {
   .hire-me-parent {
     width: 85%;
-    margin: 6rem auto 4rem auto;
+    margin: 6rem auto 5rem auto;
 
     .about-me {
       .career-profile {
@@ -277,40 +288,53 @@
 }
 
 @media screen and (max-width: 450px) and (min-width: 200px) {
-  .hire-me-parent {
-    width: 85%;
-    height: 70vh;
-    margin: 3rem auto 5rem auto;
 
-    .about-me {
-      display: none;
+  .hire-me-parent {
+    width: 90%;
+    height: 100%;
+    margin: 0 auto 5rem auto;
+
+    .heading {
+      margin: 6rem 0 2rem 0;
+      font-weight: 300;
+      font-size: 16px;
     }
 
-    .contact-form {
-      width: 100%;
+    .wrapper {
+      margin: 0 auto 8.5rem auto;
+      height: 25rem;
 
-      form {
-        h2 {
-          font-size: 16px;
-        }
-
-        label {
-          input {
-            width: 15rem;
+      .about-me {
+        display: none;
+      }
+  
+      .contact-form {
+        width: 100%;
+  
+        form {
+          h2 {
+            font-size: 16px;
           }
-
-          textarea {
-            max-width: 15rem;
-            min-width: 15rem;
-            max-height: 8rem;
-            min-height: 8rem;
+  
+          label {
+            input {
+              width: 15rem;
+            }
+  
+            textarea {
+              max-width: 15rem;
+              min-width: 15rem;
+              max-height: 8rem;
+              min-height: 8rem;
+            }
           }
-        }
-
-        button {
-          margin-right: 2rem;
+  
+          button {
+            margin-right: 2rem;
+          }
         }
       }
     }
   }
+  
 }

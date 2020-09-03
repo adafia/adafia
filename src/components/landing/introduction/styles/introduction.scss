@@ -1,16 +1,18 @@
 @import '../../../../colours';
 
 .introduction-parent {
-  height: 100vh;
+  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  margin: 8rem auto 2rem auto;
 
   .wrapper {
     display: flex;
-    height: 60%;
+    height: 30rem;
     width: 60%;
+    margin-bottom: 4rem;
     -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
     -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
     box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
@@ -176,7 +178,7 @@
   }
 
   .scroll-icon {
-    bottom: -11%;
+    // bottom: 0;
     position: relative;
     width: 2em;
     height: 4em;
