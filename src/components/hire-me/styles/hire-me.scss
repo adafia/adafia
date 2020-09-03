@@ -72,12 +72,18 @@
           padding: 0.5rem;
           text-align: center;
           opacity: 1;
+          transition: .5s ease-in-out;
 
           a {
             text-decoration: none;
             color: $light;
             font-size: 16px;
+            
           }
+        }
+
+        .read-resume:hover {
+          background-color: $light-grey;
         }
       }
     }
@@ -113,7 +119,7 @@
             height: 3rem;
             padding: 1rem;
             border: none;
-            background-color: $dark-grey;
+            background-color: $semi-light;
             border-radius: 2px;
             transition: 0.5s ease-in-out;
           }
@@ -123,12 +129,12 @@
             font-family: 'Montserrat', sans-serif, monospace;
             font-weight: 300;
             opacity: 0.5;
-            color: $semi-light;
+            color: $light-grey;
           }
 
           input:focus,
           textarea:focus {
-            background-color: $light-grey;
+            background-color: $light;
             outline: none;
           }
 
@@ -140,9 +146,9 @@
             padding: 0.5rem;
             border: none;
             border-radius: 2px;
-            background-color: $dark-grey;
-            color: $semi-light;
+            background-color: $semi-light;
             transition: 0.5s ease-in-out;
+            font-family: 'Montserrat', sans-serif, monospace;
           }
         }
 
@@ -156,6 +162,7 @@
           margin-right: 4rem;
           font-size: 16px;
           border: none;
+          transition: .5s ease-in-out;
         }
 
         button:hover {
