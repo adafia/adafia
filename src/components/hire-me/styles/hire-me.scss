@@ -72,13 +72,12 @@
           padding: 0.5rem;
           text-align: center;
           opacity: 1;
-          transition: .5s ease-in-out;
+          transition: 0.5s ease-in-out;
 
           a {
             text-decoration: none;
             color: $light;
             font-size: 16px;
-            
           }
         }
 
@@ -162,7 +161,7 @@
           margin-right: 4rem;
           font-size: 16px;
           border: none;
-          transition: .5s ease-in-out;
+          transition: 0.5s ease-in-out;
         }
 
         button:hover {
@@ -179,13 +178,16 @@
 }
 
 @media screen and (max-width: 1068px) {
-  .wrapper {
-    width: 90%;
+  .hire-me-parent {
+    width: 85%;
+    margin: 2rem auto 5rem auto;
 
-    .contact-form {
-      form {
-        button {
-          margin-right: 4rem;
+    .wrapper {
+      .contact-form {
+        form {
+          button {
+            margin-right: 1.5rem;
+          }
         }
       }
     }
@@ -193,43 +195,62 @@
 }
 
 @media screen and (max-width: 868px) {
-  .wrapper {
+  .hire-me-parent {
     width: 85%;
-    margin: 6rem auto 4rem auto;
+    margin: 2rem auto 5rem auto;
 
-    .about-me {
-      .career-profile {
-        width: 90%;
-        padding: 0.8rem;
-        margin: -35% 0 0 5%;
-
-        h3.name {
-          font-size: 14px;
-        }
-
-        h4 {
-          font-size: 12px;
-        }
-      }
+    .heading {
+      font-size: 16px;
     }
 
-    .contact-form {
-      width: 55%;
+    .wrapper {
+      .about-me {
+        .career-profile {
+          width: 15rem;
+          left: 3%;
 
-      form {
-        label {
-          input {
-            width: 18rem;
+          h3 {
+            font-size: 14px;
           }
 
-          textarea {
-            max-width: 18rem;
-            min-width: 18rem;
+          h4 {
+            font-size: 12px;
+          }
+
+          p {
+            font-size: 11px;
+          }
+          .read-resume {
+            a {
+              font-size: 14px;
+            }
           }
         }
+      }
 
-        button {
-          margin-right: 4rem;
+      .contact-form {
+        form {
+          h2 {
+            font-size: 16px;
+          }
+
+          label {
+            margin-bottom: 0.5rem;
+
+            input {
+              width: 18rem;
+            }
+
+            textarea {
+              max-width: 18rem;
+              min-width: 18rem;
+            }
+          }
+
+          button {
+            margin-right: 2.5rem;
+            font-size: 14px;
+          }
         }
       }
     }
@@ -239,55 +260,59 @@
 @media screen and (max-width: 768px) {
   .hire-me-parent {
     width: 85%;
-    margin: 6rem auto 5rem auto;
 
-    .about-me {
-      .career-profile {
-        width: 90%;
-        padding: 0.8rem;
-        margin: -35% 0 0 5%;
+    .heading {
+      font-size: 16px;
+    }
 
-        h3.name {
-          font-size: 14px;
-        }
+    .wrapper {
+      .about-me {
+        .career-profile {
+          width: 15rem;
+          left: 0.5%;
 
-        h4 {
-          font-size: 12px;
-        }
-
-        p {
-          font-size: 12px;
-        }
-
-        .read-resume {
-          width: 5rem;
-
-          a {
+          h3 {
             font-size: 14px;
+          }
+
+          h4 {
+            font-size: 12px;
+          }
+
+          p {
+            font-size: 11px;
+          }
+          .read-resume {
+            a {
+              font-size: 14px;
+            }
           }
         }
       }
-    }
 
-    .contact-form {
-      width: 55%;
-
-      form {
-        label {
-          input {
-            width: 18rem;
+      .contact-form {
+        form {
+          h2 {
+            font-size: 16px;
           }
 
-          textarea {
-            max-width: 18rem;
-            min-width: 18rem;
-          }
-        }
+          label {
+            margin-bottom: 0.5rem;
 
-        button {
-          margin-right: 2rem;
-          font-size: 14px;
-          width: 5rem;
+            input {
+              width: 18rem;
+            }
+
+            textarea {
+              max-width: 18rem;
+              min-width: 18rem;
+            }
+          }
+
+          button {
+            margin-right: 1rem;
+            font-size: 14px;
+          }
         }
       }
     }
@@ -295,7 +320,6 @@
 }
 
 @media screen and (max-width: 450px) and (min-width: 200px) {
-
   .hire-me-parent {
     width: 90%;
     height: 100%;
@@ -314,20 +338,20 @@
       .about-me {
         display: none;
       }
-  
+
       .contact-form {
         width: 100%;
-  
+
         form {
           h2 {
             font-size: 16px;
           }
-  
+
           label {
             input {
               width: 15rem;
             }
-  
+
             textarea {
               max-width: 15rem;
               min-width: 15rem;
@@ -335,7 +359,7 @@
               min-height: 8rem;
             }
           }
-  
+
           button {
             margin-right: 2rem;
           }
@@ -343,5 +367,4 @@
       }
     }
   }
-  
 }

@@ -178,7 +178,6 @@
   }
 
   .scroll-icon {
-    // bottom: 0;
     position: relative;
     width: 2em;
     height: 4em;
@@ -240,6 +239,7 @@
   .introduction-parent {
     justify-content: flex-start;
     align-items: center;
+    margin: .5rem auto 2rem auto;
   
     .wrapper {
       margin-top: 3.5rem;

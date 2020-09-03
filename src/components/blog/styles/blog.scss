@@ -178,3 +178,49 @@
     }
   }
 }
+
+@media screen and (max-width: 450px) and (min-width: 200px){
+  .blog-parent {
+    width: 90%;
+    height: 100vh;
+
+    h2 {
+      margin: 1rem 0 1rem 0;
+      font-size: 15px;
+    }
+  
+    .blogs {
+      padding-bottom: 8rem;
+  
+      .blog-card {
+        img {
+          margin-bottom: 0.1rem;
+        }
+  
+        .blog-details {
+          .blog-title {
+            a {
+              font-size: 14px;
+            }
+          }
+  
+          .tags {
+            span {
+              font-size: 10px;
+            }
+          }
+  
+          .blog-description {
+            font-size: 12px;
+          }
+        }
+  
+        a.read-blog {
+          background: $dark;
+          font-size: 12px;
+        }
+      }
+    }
+  }
+
+}
