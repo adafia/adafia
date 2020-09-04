@@ -91,7 +91,7 @@
 @media screen and (max-width: 868px) {
   .blog-parent {
     width: 90%;
-    height: 100vh;
+    height: 100%;
 
     h2 {
       margin: 3rem 0 1rem 0;
@@ -99,7 +99,7 @@
     }
   
     .blogs {
-      padding-bottom: 8rem;
+      padding-bottom: 0;
       width: 100%;
   
       .blog-card {
@@ -137,7 +137,7 @@
 @media screen and (max-width: 768px) {
   .blog-parent {
     width: 90%;
-    height: 100vh;
+    height: 100%;
 
     h2 {
       margin: 3rem 0 1rem 0;
@@ -145,9 +145,10 @@
     }
   
     .blogs {
-      padding-bottom: 8rem;
+      padding-bottom: 0;
   
       .blog-card {
+        width: 18rem;
         img {
           margin-bottom: 0.1rem;
         }

@@ -58,13 +58,7 @@ class NavBar extends Component {
                 </a>
               </li>
               <li className='nav-item'>
-                <a
-                  href='https://github.com/adafia'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                >
-                  engineer
-                </a>
+                <Link to='/engineer'>engineer</Link>
               </li>
             </ul>
           </nav>
@@ -109,14 +103,10 @@ class NavBar extends Component {
               </Link>
             </li>
             <li>
-              <a
-                href='https://github.com/adafia'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
+              <Link to='/engineer'>
                 <FontAwesomeIcon className='icon' icon={faCode} />
                 <span>Engineer</span>
-              </a>
+              </Link>
             </li>
             <li>
               <Link to='/hire-me'>

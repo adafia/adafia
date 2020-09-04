@@ -1,4 +1,5 @@
 import React, { Fragment, Component } from 'react';
+import { Link } from 'react-router-dom';
 import $ from 'jquery';
 import './styles/introduction.scss';
 
@@ -39,13 +40,9 @@ export default class Introduction extends Component {
               </a>
             </div>
             <div className='engineer'>
-              <a
-                href='https://github.com/adafia'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
+              <Link to='/engineer'>
                 <span>See projects</span>
-              </a>
+              </Link>
               <p>
                 Technology enthusiast with a plethora of skills relevant to the
                 field of full-stack web application engineering and development.
