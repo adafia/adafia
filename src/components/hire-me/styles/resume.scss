@@ -1,7 +1,80 @@
 @import '../../../_colours.scss';
 
 .pdf-parent {
-  height: 100vh;
-  width: 60%;
-  margin: 0 auto;
+  height: 100%;
+
+  .pdf-wrapper {
+    margin: 6rem auto;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+
+    .pdf {
+      -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    }
+    .controls {
+      display: flex;
+      position: absolute;
+      height: 2rem;
+      align-items: center;
+      top: 92.5%;
+      -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+
+      button {
+        border: none;
+        background: $light;
+        width: 2.5rem;
+        height: 100%;
+        transition: 0.5s ease-in-out;
+
+        .icon {
+          font-size: 20px;
+        }
+      }
+
+      button:hover {
+        background: $dark;
+        color: $light;
+      }
+
+      .previous {
+        margin-right: 1rem;
+        justify-self: flex-start;
+      }
+
+      .next {
+        margin-left: 1rem;
+        justify-self: flex-end;
+      }
+    }
+
+    .download {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      top: 3%;
+      left: 71%;
+      height: 3rem;
+      width: 3rem;
+      border-radius: 50%;
+      text-decoration: none;
+      color: $dark;
+      transition: 0.5s ease-in-out;
+      -webkit-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+      box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
+    }
+
+    .download:hover {
+      background: $dark;
+      color: $light;
+    }
+  }
 }

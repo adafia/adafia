@@ -1,8 +1,13 @@
 import React, { useState } from 'react';
 import { Document, Page } from 'react-pdf';
 import resume from './data/resume.pdf';
-import './styles/resume.scss'
-
+import './styles/resume.scss';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faLongArrowAltLeft,
+  faLongArrowAltRight,
+  faDownload,
+} from '@fortawesome/free-solid-svg-icons';
 
 export default function Resume() {
   const [numPages, setNumPages] = useState(null);
@@ -25,30 +30,49 @@ export default function Resume() {
     changePage(1);
   }
 
+  const cv =
+    'https://drive.google.com/file/d/1jqGgm7X1F5txG0pZ492U_Rbe5j3p1Z88/view?usp=sharing';
+
   return (
     <div className='pdf-parent'>
-      <Document
-        className='pdf'
-        file={resume}
-        options={{ workerSrc: '/pdf.worker.js' }}
-        onLoadSuccess={onDocumentLoadSuccess}
-      >
-        <Page pageNumber={pageNumber} />
-      </Document>
-      <div>
-        <p>
-          Page {pageNumber || (numPages ? 1 : '--')} of {numPages || '--'}
-        </p>
-        <button type='button' disabled={pageNumber <= 1} onClick={previousPage}>
-          Previous
-        </button>
-        <button
-          type='button'
-          disabled={pageNumber >= numPages}
-          onClick={nextPage}
+      <div className='pdf-wrapper'>
+        <Document
+          className='pdf'
+          file={resume}
+          options={{ workerSrc: '/pdf.worker.js' }}
+          onLoadSuccess={onDocumentLoadSuccess}
         >
-          Next
-        </button>
+          <Page pageNumber={pageNumber} />
+        </Document>
+        <div className='controls'>
+          <button
+            className='previous'
+            type='button'
+            disabled={pageNumber <= 1}
+            onClick={previousPage}
+          >
+            <FontAwesomeIcon className='icon' icon={faLongArrowAltLeft} />
+          </button>
+          <p>
+            {pageNumber || (numPages ? 1 : '--')} of {numPages || '--'}
+          </p>
+          <button
+            className='next'
+            type='button'
+            disabled={pageNumber >= numPages}
+            onClick={nextPage}
+          >
+            <FontAwesomeIcon className='icon' icon={faLongArrowAltRight} />
+          </button>
+        </div>
+        <a
+          className='download'
+          href={cv}
+          target='_blank'
+          rel='noopener noreferrer'
+        >
+          <FontAwesomeIcon className='icon' icon={faDownload} />
+        </a>
       </div>
     </div>
   );
