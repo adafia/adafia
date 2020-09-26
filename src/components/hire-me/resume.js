@@ -31,7 +31,7 @@ export default function Resume() {
   }
 
   const cv =
-    'https://drive.google.com/file/d/1jqGgm7X1F5txG0pZ492U_Rbe5j3p1Z88/view?usp=sharing';
+    'https://drive.google.com/file/d/1bw-SYMTmEKpFfqsUsutPARheHvg4p0eW/view?usp=sharing';
 
   return (
     <div className='pdf-parent'>
