@@ -1,10 +1,10 @@
 import React from 'react';
-import Menu from './Menu'
+import NavBar from './NavBar'
 
 export default ({ className = 'container', children }) => {
   return (
     <div>
-      <Menu />
+      <NavBar />
       <div className={className}>
         {children}
       </div>
