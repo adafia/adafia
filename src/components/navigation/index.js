@@ -49,13 +49,7 @@ class NavBar extends Component {
                 <Link to='/'>home</Link>
               </li>
               <li className='nav-item'>
-                <a
-                  href='https://dribbble.com/_adafia_'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                >
-                  designer
-                </a>
+                <Link to='/blog'>blogs</Link>
               </li>
               <li className='nav-item'>
                 <Link to='/engineer'>engineer</Link>
@@ -81,20 +75,16 @@ class NavBar extends Component {
           <ul className='menu'>
             <div className='slider'></div>
             <li>
-              <Link to='/blog'>
+              <Link to='/resume-mobile'>
                 <FontAwesomeIcon className='icon' icon={faFileAlt} />
-                <span>Blog</span>
+                <span>Resume</span>
               </Link>
             </li>
             <li>
-              <a
-                href='https://dribbble.com/_adafia_'
-                target='_blank'
-                rel='noopener noreferrer'
-              >
+              <Link to='/blog'>
                 <FontAwesomeIcon className='icon' icon={faPencilRuler} />
-                <span>Designer</span>
-              </a>
+                <span>Blogger</span>
+              </Link>
             </li>
             <li>
               <Link to='/' className='active-icon'>

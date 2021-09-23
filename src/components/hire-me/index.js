@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Contact from './contact';
 import './styles/hire-me.scss';
-import edem from './assets/sam.JPG';
+import edem from './assets/edemg.png';
 
 
 export default function HireMe() {
@@ -16,9 +16,9 @@ export default function HireMe() {
           </div>
           <div className='career-profile'>
             <h3 className='name'>Samuel Adafia</h3>
-            <h4>Software Engineer & UI/UX Designer</h4>
+            <h4>Software Engineer</h4>
             <p>
-              Technology and design enthusiast with a plethora of skills
+              Technology enthusiast with a plethora of skills
               relevant to the field of software engineering.
             </p>
             <div className='read-resume'>

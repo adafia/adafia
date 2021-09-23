@@ -23,20 +23,18 @@ export default class Introduction extends Component {
       <Fragment>
         <div className='introduction-parent'>
           <div className='wrapper'>
-            <div className='designer'>
-              <h2>designer.</h2>
+            <div className='blogger'>
+              <h2>blogger.</h2>
               <p>
-                UI/UX designer that takes pride in creating beautiful and
-                functionally intuitive user interfaces that reward users with a
-                satisfying experience.
+                I document my learning journey through short blog posts on <em>dev.to</em>. This reminds me of how far I've grown as an engineer and also serves as a way for me to give back to the community that has contributed to building me up.
               </p>
-              <p>Take a look at some of my designs</p>
+              <p>Take a look at some of my blog posts. Share or provide feedback where necessary.</p>
               <a
-                href='https://dribbble.com/_adafia_'
+                href='https://dev.to/adafia'
                 target='_blank'
                 rel='noopener noreferrer'
               >
-                <span>See designs</span>
+                <span>See blogs</span>
               </a>
             </div>
             <div className='engineer'>
@@ -44,12 +42,10 @@ export default class Introduction extends Component {
                 <span>See projects</span>
               </Link>
               <p>
-                Technology enthusiast with a plethora of skills relevant to the
-                field of full-stack web application engineering and development.
+                I am a technology enthusiast with professional experience in Full-Stack Software Engineering and Development.
               </p>
               <p>
-                Experience in building both RESTFUL and GraphQL APIs with the
-                MERN and PERN JavaScript stack.
+                I build RESTful APIs with Node.js, manage and persist data with MongoDB or PostgreSQL, and connect them to single-page client-side applications built with React.js.
               </p>
               <h2>engineer.</h2>
             </div>

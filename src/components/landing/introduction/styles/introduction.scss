@@ -17,7 +17,7 @@
     -moz-box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
     box-shadow: 3px 4px 16px -4px rgba(150, 150, 150, 1);
 
-    .designer {
+    .blogger {
       display: flex;
       flex-direction: column;
       background-color: $dark;
@@ -230,7 +230,7 @@
     .wrapper {
       width: 85%;
     }
-    
+
   }
 }
 
@@ -240,30 +240,30 @@
     justify-content: flex-start;
     align-items: center;
     margin: .5rem auto 2rem auto;
-  
+
     .wrapper {
       margin-top: 3.5rem;
       margin-bottom: 0;
       flex-direction: column;
       height: 75%;
       width: 85%;
-  
-      .designer {
+
+      .blogger {
         flex-direction: column;
         height: 50%;
         width: 100%;
         padding: 1rem;
-  
+
         h2 {
           font-size: 20px;
           margin-bottom: .5rem;
         }
-  
+
         p {
           margin-bottom: .5rem;
           font-size: 12px;
         }
-  
+
         a {
           margin-top: 1rem;
           width: 7rem;
@@ -271,34 +271,34 @@
           border: 0.01rem solid $light;
         }
       }
-  
+
       .engineer {
         height: 50%;
         width: 100%;
         padding: 1rem;
-  
+
         h2 {
           font-size: 20px;
         }
-  
+
         p {
           margin-bottom: .5rem;
           font-size: 12px;
         }
-  
+
         a {
           margin-bottom: 1rem;
           border: 0.01rem solid $dark;
           width: 7rem;
           font-size: 12px;
         }
-  
+
       }
     }
-  
+
     .scroll-icon {
       display: none;
     }
   }
-  
+
 }
