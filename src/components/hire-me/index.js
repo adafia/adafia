@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import Contact from './contact';
 import './styles/hire-me.scss';
-import edem from './assets/edemg.png';
+import edem from './assets/edem-no-bg.png';
 
 
 export default function HireMe() {
