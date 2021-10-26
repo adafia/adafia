@@ -35,7 +35,7 @@ export default function Resume() {
 
   return (
     <div className='pdf-parent'>
-      <div className='pdf-wrapper'>
+      <div className='pdf-wrapper' style={{ width: 500 }}>
         <Document
           className='pdf'
           file={resume}

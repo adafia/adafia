@@ -78,3 +78,14 @@
     }
   }
 }
+
+
+@media screen and (max-width: 450px) {
+  .pdf-parent {
+    .pdf-wrapper {
+      .pdf {
+        width: 400px;
+      }
+    }
+  }
+}

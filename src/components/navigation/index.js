@@ -75,7 +75,7 @@ class NavBar extends Component {
           <ul className='menu'>
             <div className='slider'></div>
             <li>
-              <Link to='/resume-mobile'>
+              <Link to='/resume'>
                 <FontAwesomeIcon className='icon' icon={faFileAlt} />
                 <span>Resume</span>
               </Link>
