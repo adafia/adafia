@@ -31,7 +31,7 @@ export default function Resume() {
   }
 
   const cv =
-    'https://drive.google.com/file/d/1bw-SYMTmEKpFfqsUsutPARheHvg4p0eW/view?usp=sharing';
+    'https://drive.google.com/file/d/1IjzjjbuHDDjj-liYrCxB5nWaB5QJZhKA/view?usp=sharing';
 
   return (
     <div className='pdf-parent'>
@@ -65,14 +65,17 @@ export default function Resume() {
             <FontAwesomeIcon className='icon' icon={faLongArrowAltRight} />
           </button>
         </div>
-        <a
-          className='download'
-          href={cv}
-          target='_blank'
-          rel='noopener noreferrer'
-        >
-          <FontAwesomeIcon className='icon' icon={faDownload} />
-        </a>
+        <div>
+          <a
+            className='download'
+            href={cv}
+            target='_blank'
+            rel='noopener noreferrer'
+          >
+            <FontAwesomeIcon className='icon' icon={faDownload} />
+          </a>
+        </div>
+
       </div>
     </div>
   );
