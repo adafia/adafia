@@ -66,10 +66,10 @@ class NavBar extends Component {
           </Link>
         </footer>
         <div className='mobile-logo'>
-          <Link to='/' className='logo-wrap'>
+          <div className='logo-wrap'>
             <img className='logo' src={flame} alt='flame-logo' />
             <p>{logoName}</p>
-          </Link>
+          </div>
         </div>
         <div className='mobile-menu'>
           <ul className='menu'>
