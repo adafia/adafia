@@ -9,11 +9,11 @@ export default class Introduction extends Component {
         <div className='introduction-parent'>
           <div className='wrapper'>
             <div className='blogger'>
-              <h2>about me</h2>
+              <h2>about me.</h2>
               <p>
                 Hello, my name is Samuel Adafia, welcome to my slice of the internet. I'm a Youtube and Udemy trained full-stack web developer.
               </p>
-              <p>I love building software and have been building for the web for the past 5 years. I'm currently studying mechatronic engineering so I can build robots and the software that makes them functional.
+              <p>I love building software and have been building for the web for the past 5 years. I'm currently studying mechatronic engineering so I can be valuable in the robot uprising.
               </p>
               <Link to='/engineer'>
                 <span>See projects</span>

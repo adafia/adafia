@@ -5,6 +5,7 @@ import Landing from '../landing';
 import Blog from '../blog';
 import HireMe from '../hire-me';
 import Resume from '../hire-me/resume';
+import ResumeMobile from '../hire-me/resume-mobile';
 import Engineer from '../engineer';
 
 export default function Routes () {
@@ -16,6 +17,7 @@ export default function Routes () {
           <Route exact path='/blog' component={Blog} />
           <Route exact path='/hire-me' component={HireMe} />
           <Route exact path='/resume' component={Resume} />
+          <Route exact path='/resume-mobile' component={ResumeMobile} />
           <Route exact path='/engineer' component={Engineer} />
       </Switch>
     </div>
