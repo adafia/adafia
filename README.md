@@ -1,16 +1,18 @@
+# Welcome, GitHub surfer
 
-# Hi, I'm adafia 👋
+I am Samuel Adafia, a software engineer currently working in the sustainable energy space.
+In my free time, I'm goofing around with my family and exploring local-first software.
 
-I'm a **Software Engineer** based in **Krakow, Poland**. I enjoy building things that solve problems, look beautiful and scale.
+I write occasionally and share my posts at [adafia.io](https://adafia.io).
 
-### 🛠️ What I'm working with
-* **Languages:** Go, TypeScript, SQL
-* **Tools:** React, Node.js, Bun.js, Docker
-* **Currently Learning:** Swift
+I heard this quote on one of [Ryan Peterman's](https://www.ryanlpeterman.dev/) podcast episodes:
 
-### 📫 Let's Connect
-* **Portfolio:** [adafia.io](https://adafia.io)
+> [!TIP]
+> In a world where you can be anything, be kind. — Clare Pooley
+
+I love it so much that I try to live by it and share it whenever I can.
+
+## Elsewhere
+
+* **Blog:** [adafia.io](https://adafia.io)
 * **LinkedIn:** [/in/samuel-a-08418894](https://www.linkedin.com/in/samuel-a-08418894/)
-
----
-*"Code is like humour. When you have to explain it, it’s bad."*
